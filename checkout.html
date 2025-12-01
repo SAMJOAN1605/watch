@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Waynes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout-style.css">
+    <link rel="stylesheet" href="cart-style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="logoo.png" alt="Waynes Logo"></a>
+            <div class="menu-toggle" >
+                <i class="bi bi-list"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-bar" placeholder="Search">
+                <span class="search-icon"><i class="bi bi-search"></i></span>
+            </div>
+            <div class="actions">
+                <a href="cart.html" class="btn">
+                    <i class="bi bi-cart"></i>
+                </a>
+                    <!-- phone login removed -->
+                </div>
+            </div>
+        </div>
+    </nav>
+ 
+    <!-- Checkout Progress Bar -->
+    <div class="checkout-progress">
+        <div class="progress-step active">
+            <div class="step-circle">1</div>
+            <span>Shopping Cart</span>
+        </div>
+        <div class="progress-line"></div>
+        <div class="progress-step active">
+            <div class="step-circle">2</div>
+            <span>Checkout</span>
+        </div>
+        <div class="progress-line"></div>
+        <div class="progress-step">
+            <div class="step-circle">3</div>
+            <span>Order Complete</span>
+        </div>
+    </div>
+ 
+    <!-- Checkout Section -->
+    <section class="checkout-container">
+        <div class="checkout-grid">
+            <!-- Left Side - Billing & Shipping -->
+            <div class="checkout-left">
+                <h2><i class="bi bi-person-circle"></i> Billing Details</h2>
+                
+                <form id="checkout-form">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+ 
+                    <!-- Shipping Address -->
+                    <div class="form-section">
+                        <h3>Shipping Address</h3>
+                        
+                        <div class="form-group">
+                            <label for="address">Street Address *</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="apartment">Apartment, suite, etc. (optional)</label>
+                            <input type="text" id="apartment" name="apartment">
+                        </div>
+ 
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State *</label>
+                                <select id="state" name="state" required>
+                                    <option value="">Select State</option>
+                                    <option value="TN">Tamil Nadu</option>
+                                    <option value="KA">Karnataka</option>
+                                    <option value="MH">Maharashtra</option>
+                                    <option value="DL">Delhi</option>
+                                    <option value="UP">Uttar Pradesh</option>
+                                    <!-- Add more states as needed -->
+                                </select>
+                            </div>
+                        </div>
+ 
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="zipCode">ZIP / Postal Code *</label>
+                                <input type="text" id="zipCode" name="zipCode" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <select id="country" name="country" required>
+                                    <option value="IN">India</option>
+                                    <option value="US">United States</option>
+                                    <option value="UK">United Kingdom</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <!-- Payment Method -->
+                    <div class="form-section">
+                        <h3>Payment Method</h3>
+                        
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cod" checked>
+                                <div class="payment-card">
+                                    <i class="bi bi-cash-coin"></i>
+                                    <span>Cash on Delivery</span>
+                                </div>
+                            </label>
+ 
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card">
+                                <div class="payment-card">
+                                    <i class="bi bi-credit-card"></i>
+                                    <span>Credit / Debit Card</span>
+                                </div>
+                            </label>
+ 
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="upi">
+                                <div class="payment-card">
+                                    <i class="bi bi-google"></i>
+                                    <span>GooglePay</span>
+                                </div>
+                            </label>
+ 
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="netbanking">
+                                <div class="payment-card">
+                                    <i class="bi bi-bank"></i>
+                                    <span>Net Banking</span>
+                                </div>
+                            </label>
+                        </div>
+ 
+                        <!-- Card Details (shown when card is selected) -->
+                        <div id="card-details" class="card-payment-form" style="display: none;">
+                            <div class="form-group">
+                                <label for="cardNumber">Card Number</label>
+                                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                            </div>
+ 
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiry Date</label>
+                                    <input type="text" id="expiry" placeholder="MM/YY" maxlength="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" placeholder="123" maxlength="3">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <!-- Order Notes -->
+                    <div class="form-section">
+                        <h3>Order Notes (Optional)</h3>
+                        <div class="form-group">
+                            <textarea id="orderNotes" name="orderNotes" rows="4" placeholder="Any special instructions for your order?"></textarea>
+                        </div>
+                    </div>
+                </form>
+            </div>
+ 
+            <!-- Right Side - Order Summary -->
+            <div class="checkout-right">
+                <div class="order-summary-card">
+                    <h2><i class="bi bi-receipt"></i> Order Summary</h2>
+ 
+                    <!-- Cart Items -->
+                    <div class="summary-items" id="checkout-items">
+                        <!-- Items will be loaded here by JavaScript -->
+                    </div>
+ 
+                    <!-- Promo Code -->
+                    <div class="promo-section">
+                        <input type="text" id="promo-code" placeholder="Enter promo code">
+                        <button type="button" id="apply-promo">Apply</button>
+                    </div>
+                    <div id="promo-message"></div>
+ 
+                    <!-- Price Breakdown -->
+                    <div class="price-breakdown">
+                        <div class="price-row">
+                            <span>Subtotal</span>
+                            <span id="checkout-subtotal">₹0</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Shipping</span>
+                            <span style="color: #0abf30;">Free</span>
+                        </div>
+                        <div class="price-row discount-row" style="display: none;">
+                            <span>Discount</span>
+                            <span id="checkout-discount" style="color: #0abf30;">-₹0</span>
+                        </div>
+                        <div class="price-row total-row">
+                            <span>Total</span>
+                            <span id="checkout-total">₹0</span>
+                        </div>
+                    </div>
+ 
+                    <!-- Place Order Button -->
+                    <button type="button" class="place-order-btn" id="place-order">
+                        <i class="bi bi-bag-check"></i>
+                        Place Order
+                    </button>
+ 
+                    <!-- Security Badges -->
+                    <div class="security-badges">
+                        <div class="badge-item">
+                            <i class="bi bi-shield-check"></i>
+                            <span>Secure Checkout</span>
+                        </div>
+                        <div class="badge-item">
+                            <i class="bi bi-truck"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="badge-item">
+                            <i class="bi bi-arrow-counterclockwise"></i>
+                            <span>Easy Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Waynes</h3>
+                    <p>Crafting exceptional timepieces for discerning individuals.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>+1 (555) 123-4567</li>
+                        <li>info@waynes.com</li>
+                        <li>123 Watch Street, Chennai</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Waynes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+ 
+    <script src="main.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

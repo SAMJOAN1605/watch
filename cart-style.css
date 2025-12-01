@@ -1,0 +1,689 @@
+/* ============================================
+   WAYNES CART PAGE STYLES - CORRECTED
+   Matches your exact layout from screenshot
+   ============================================ */
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Cart Section Container */
+.cart-section {
+    padding: 200px 2rem 4rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: 70vh;
+}
+
+/* Cart Page Title */
+.cart-page-title {
+    font-size: 2.5rem;
+    color: #000;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+
+
+/* ============================================
+   CART TABLE - MAIN LAYOUT
+   ============================================ */
+.cart-table-wrapper {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Table Header */
+.cart-table thead {
+    background: #f8f8f8;
+}
+
+.cart-table thead th {
+    color: #000;
+    font-weight: 600;
+    padding: 1.2rem 1.5rem;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Specific column alignments */
+.cart-table thead th:nth-child(3),
+.cart-table thead th:nth-child(4),
+.cart-table thead th:nth-child(5) {
+    text-align: center;
+}
+
+.cart-table thead th:last-child {
+    text-align: center;
+}
+
+/* Table Body Rows */
+.cart-table tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+}
+
+.cart-table tbody tr:hover {
+    background: #fafafa;
+}
+
+.cart-table tbody td {
+    padding: 1.5rem 1.5rem;
+    vertical-align: middle;
+}
+
+/* Product Image Cell */
+.cart-table tbody td:first-child {
+    width: 100px;
+}
+
+.table-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Details Cell */
+.cart-table tbody td:nth-child(2) {
+    width: 30%;
+}
+
+.table-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 0.3rem;
+    display: block;
+}
+
+.table-description {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Price Cell */
+.cart-table tbody td:nth-child(3) {
+    text-align: center;
+    width: 15%;
+}
+
+.table-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #f00;
+    display: inline-block;
+}
+
+/* Quantity Cell */
+.cart-table tbody td:nth-child(4) {
+    text-align: center;
+    width: 12%;
+}
+
+.quantity {
+    width: 65px;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    background: #fff;
+}
+
+.quantity:focus {
+    outline: none;
+    border-color: #f00;
+    box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.1);
+}
+
+/* Subtotal Cell */
+.cart-table tbody td:nth-child(5) {
+    text-align: center;
+    width: 15%;
+}
+
+.table-subtotal {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #000;
+    display: inline-block;
+}
+
+/* Remove Cell */
+.cart-table tbody td:nth-child(6) {
+    text-align: center;
+    width: 8%;
+}
+
+.table-trash {
+    font-size: 1.3rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-block;
+}
+
+.table-trash:hover {
+    color: #f00;
+    transform: scale(1.2);
+}
+
+/* ============================================
+   CART SUMMARY BOX
+   ============================================ */
+.cart-summary-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 2rem;
+}
+
+.cart-summary {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    min-width: 400px;
+    max-width: 450px;
+}
+
+.cart-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 0;
+}
+
+.cart-summary-row:not(:last-child) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cart-summary-label {
+    font-size: 1rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.cart-summary-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #000;
+}
+
+/* Total Row - Red styling */
+.cart-summary-total {
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+    border-top: 2px solid #f00 !important;
+}
+
+.cart-summary-total .cart-summary-label {
+    font-size: 1.3rem;
+    color: #f00;
+    font-weight: 700;
+}
+
+.cart-summary-total .cart-summary-value {
+    font-size: 1.6rem;
+    color: #f00;
+    font-weight: 700;
+}
+
+/* ============================================
+   CART ACTION BUTTONS
+   ============================================ */
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+/* Clear Cart Button */
+.clear-cart-btn {
+    padding: 0.9rem 2rem;
+    background: transparent;
+    color: #f00;
+    border: 2px solid #f00;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.clear-cart-btn:hover {
+    background: #f00;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+}
+
+/* Continue Shopping Button */
+.continue-shopping-btn {
+    padding: 0.9rem 2rem;
+    background: #fff;
+    color: #333;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.continue-shopping-btn:hover {
+    border-color: #f00;
+    color: #f00;
+    transform: translateY(-2px);
+}
+
+/* Checkout Button */
+.checkout-btn {
+    padding: 0.9rem 2.5rem;
+    background: linear-gradient(135deg, #f00 0%, #d00 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+.checkout-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 0, 0, 0.4);
+    background: linear-gradient(135deg, #d00 0%, #b00 100%);
+}
+
+/* ============================================
+   EMPTY CART STATE
+   ============================================ */
+.empty-cart-message {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: #fff;
+    border-radius: 16px;
+    animation: fadeIn 0.5s ease;
+}
+
+.empty-cart-message i {
+    font-size: 5rem;
+    color: #ddd;
+    margin-bottom: 1.5rem;
+}
+
+.empty-cart-message h3 {
+    font-size: 1.8rem;
+    color: #666;
+    margin-bottom: 0.8rem;
+}
+
+.empty-cart-message p {
+    color: #999;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.empty-cart-message .cta-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: #f00;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.empty-cart-message .cta-btn:hover {
+    background: #d00;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   CART BADGE
+   ============================================ */
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #f00;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 50%;
+    min-width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(255, 0, 0, 0.4);
+}
+
+/* ============================================
+   NOTIFICATION TOAST
+   ============================================ */
+.cart-notification {
+    position: fixed;
+    top: 100px;
+    right: -400px;
+    background: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    z-index: 10000;
+    transition: right 0.3s ease;
+    border-left: 4px solid #0abf30;
+    min-width: 300px;
+}
+
+.cart-notification.show {
+    right: 20px;
+}
+
+.cart-notification i {
+    font-size: 1.4rem;
+    color: #0abf30;
+}
+
+.cart-notification span {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.cart-notification.error {
+    border-left-color: #f00;
+}
+
+.cart-notification.error i {
+    color: #f00;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes badge-pop {
+    0% { transform: scale(0); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes cart-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.cart-pulse {
+    animation: cart-pulse 0.3s ease;
+}
+
+/* badge pop helper class */
+.cart-badge.badge-pop { animation: badge-pop .34s ease both; }
+
+/* Page header for cart (helps place wishlist icon on left with title) */
+.cart-header { display:flex; align-items:center; gap:12px; margin-bottom: 18px; }
+.cart-header .btn { display:inline-flex; align-items:center; justify-content:center; }
+
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablet - 1024px and below */
+@media (max-width: 1024px) {
+    .cart-section {
+        padding: 130px 1.5rem 3rem;
+    }
+
+    .cart-page-title {
+        font-size: 2rem;
+    }
+
+    .cart-summary-wrapper {
+        justify-content: center;
+    }
+
+    .cart-summary {
+        max-width: 100%;
+        min-width: auto;
+    }
+}
+
+/* Tablet/Mobile - 768px and below */
+@media (max-width: 768px) {
+    .cart-section {
+        padding: 120px 1rem 2rem;
+    }
+
+    .cart-page-title {
+        font-size: 1.7rem;
+    }
+
+    /* Make table scrollable */
+    .cart-table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .cart-table {
+        min-width: 650px;
+    }
+
+    .cart-table thead th,
+    .cart-table tbody td {
+        padding: 1rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .table-img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .table-title {
+        font-size: 1rem;
+    }
+
+    .table-description {
+        font-size: 0.85rem;
+    }
+
+    .quantity {
+        width: 55px;
+        padding: 0.4rem;
+    }
+
+    .cart-summary {
+        padding: 1.5rem;
+    }
+
+    .cart-actions {
+        flex-direction: column;
+    }
+
+    .clear-cart-btn,
+    .continue-shopping-btn,
+    .checkout-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Small Mobile - 480px and below */
+@media (max-width: 480px) {
+    .cart-page-title {
+        font-size: 1.5rem;
+    }
+
+    .table-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .table-price,
+    .table-subtotal {
+        font-size: 1.1rem;
+    }
+
+    .quantity {
+        width: 50px;
+    }
+
+    .cart-summary-total .cart-summary-label,
+    .cart-summary-total .cart-summary-value {
+        font-size: 1.3rem;
+    }
+
+    .clear-cart-btn,
+    .continue-shopping-btn,
+    .checkout-btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+    .cart-actions,
+    nav,
+    footer,
+    .cart-notification,
+    .table-trash {
+        display: none !important;
+    }
+
+    .cart-table-wrapper,
+    .cart-summary {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .cart-section {
+        padding: 1rem;
+    }
+}
+
+/* ---------------------------
+   WISHLIST / HEART ICON STYLES
+   Applied to nav action heart and card-level wishlist buttons
+   --------------------------- */
+.actions a[href="wishlist.html"] {
+    margin-right: 8px; /* keep small gap when sitting left of cart */
+}
+
+.actions a[href="wishlist.html"] .cart-badge {
+    background: linear-gradient(135deg,#ff6b6b,#ff4757);
+    box-shadow: 0 6px 18px rgba(255,71,87,0.18);
+}
+
+.wish-icon { /* small heart on product cards */
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:36px;
+    height:36px;
+    border-radius:10px;
+    transition:transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+.wish-icon i {
+    font-size:18px;
+    color: #c4c4c4;
+    transition: color .18s ease, transform .18s ease;
+}
+
+.wish-icon.active i,
+.wish-icon i.text-danger {
+    color: #ff4757;
+    transform: scale(1.06);
+}
+
+.wish-icon:hover { transform: translateY(-3px); box-shadow:0 8px 18px rgba(0,0,0,0.09); }
+
+/* heart pop animation for immediate feedback */
+@keyframes heart-pop {
+    0% { transform: scale(0.85); opacity: 0.8 }
+    50% { transform: scale(1.25); opacity: 1 }
+    100% { transform: scale(1); opacity: 1 }
+}
+
+.wish-pulse { animation: heart-pop .36s cubic-bezier(.2,.8,.2,1); }
+
+/* Wishlist page row animations */
+@keyframes fade-slide-up {
+    from { opacity: 0; transform: translateY(8px) }
+    to   { opacity: 1; transform: translateY(0) }
+}
+.cart-table tbody tr { transition: transform .2s ease, opacity .2s ease; }
+.cart-table tbody tr.entering { animation: fade-slide-up .25s ease both; }
+
+/* improve empty wishlist style */
+.empty-cart-message { border-radius:18px; padding:4rem 2rem; }
+.empty-cart-message i.bi-heartbreak { font-size:4.2rem; color:#ff6b6b; margin-bottom:1rem; }
+
+/* Move-to-cart & remove buttons style tweaks (wishlist page) */
+.move-to-cart { background: linear-gradient(135deg,#ff6b6b,#ff4757); border-radius:10px; border:none; color:#fff; padding:.6rem .9rem; font-weight:700; }
+.remove-from-wishlist { border:1px solid #eee; background:transparent; border-radius:8px; padding:.45rem .7rem; }
+
+/* Responsive focus */
+@media (max-width: 768px) {
+  .wish-icon { width:32px; height:32px }
+}

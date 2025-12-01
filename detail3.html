@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waynes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart-style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+      <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo"><img src="logoo.png" alt=""></a>
+      <div class="menu-toggle">
+        <i class="bi bi-list"></i>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="search-container">
+        <input type="text" id="searchInput" class="search-bar" placeholder="Search">
+        <span class="search-icon"><i class="bi bi-search"></i></span>
+      </div>
+            <div class="actions">
+                <a href="cart.html" class="btn"><i class="bi bi-cart"></i></a>
+      
+        <div class="user-auth">
+        </div>
+      </div>
+    </div>
+  </nav>
+
+    <section id="prodetails" class="section-p1">
+        <div class="single-pro-image">
+            <img src="watch3.jpg" width="100%" id="MainImg" alt="">
+
+            <div class="small-img-group">
+                <div class="small-img-col">
+                    <img src="watch3.jpg" width="100%" id="small-img" alt="">
+                </div>
+                 <div class="small-img-col">
+                    <img src="watch3.jpg" width="100%" id="small-img" alt="">
+                </div>
+                 <div class="small-img-col">
+                    <img src="watch3.jpg" width="100%" id="small-img" alt="">
+                </div>
+                 <div class="small-img-col">
+                    <img src="watch3.jpg" width="100%" id="small-img" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="details-group">
+            <h3 class="details-title">Rise</h3>
+            <p class="details-brand">Brands: <span>WAYNES</span></p>
+
+            <div class="details-price flex">
+                <span class="new-price">₹1,099</span>
+                <span class="old-price">₹3,000</span>
+                <span class="save-price"> 5% Off</span>
+            </div>
+
+            <p class="short">
+                This premium product is designed with high-quality materials to deliver durability, comfort, and style. 
+                Its modern design makes it perfect for everyday use, 
+                while the user-friendly features ensure a smooth and reliable experience. 
+                Whether for personal or professional use, it offers great value and long-lasting performance.
+            </p>
+
+            <ul class="product-list">
+                <li class="list-item-flex">
+                    <i class="bi bi-shield"></i> 2 Year Brand Warrenty
+                </li>
+                  <li class="list-item-flex">
+                    <i class="bi bi-arrow-repeat"></i> 10 days return policy
+                </li>
+                  <li class="list-item-flex">
+                    <i class="bi bi-cash"></i> Cash on Delivery
+                </li>
+            </ul>
+            <div class="details-action">
+    <input type="number" value="1" class="quantity" min="1" id="product-quantity">
+    <a href="cart.html" class="details-action-btn add-to-cart-btn">
+        <i class="bi bi-cart-plus"></i> Add to Cart
+    </a>
+</div>
+        </div>
+    </section>
+
+     <section class="details-tab container">
+    <div class="detail-tab">
+        <span class="detail-tab active" data-target="#info">
+            Additional Info
+        </span>
+        <span class="detail-tab" data-target="#reviews">Reviews(3)</span>
+    </div>
+
+    <div class="details-content">
+        <div class="details-content active-tab" content id="info">
+            <table class="info-table">
+                <tr>
+                    <th>Case Dimensions</th>
+                    <td>42mm x 10.5mm (L x H)</td>
+                </tr>
+                  <tr>
+                    <th>Strap Width</th>
+                    <td>22mm</td>
+                </tr>
+                  <tr>
+                    <th>Weight</th>
+                    <td>38g</td>
+                </tr>
+                  <tr>
+                    <th>Material</th>
+                    <td>Aerospace-grade titanium / Ceramic back</td>
+                </tr>
+                  <tr>
+                    <th>Display</th>
+                    <td>1.43" AMOLED, 466 x 466 resolution</td>
+                </tr>
+                  <tr>
+                    <th>Battery Life</th>
+                    <td>Up to 72 hours (standard mode), 10 days (power saver)</td>
+                </tr>
+                  <tr>
+                    <th>Charging Time</th>
+                    <td>90 minutes (magnetic fast charge)</td>
+                </tr>
+                  <tr>
+                    <th>Sensors</th>
+                    <td>ECG, SpO2, Heart Rate, Skin Temp, GPS, Accelerometer</td>
+                </tr>
+                   <tr>
+                    <th>Connectivity</th>
+                    <td>Bluetooth 5.3, Wi-Fi, NFC</td>
+                </tr>
+                   <tr>
+                    <th>OS Compatibility</th>
+                    <td>iOS 13+ / Android 8.0+</td>
+                </tr>
+                    <tr>
+                    <th>Warranty</th>
+                    <td>2 Years</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="details-tab-content" content id="reviews">
+            <div class="reviews-container grid">
+                <div class="reviews-single">
+                    <div>
+                        <img src="user1.jpg" alt="" class="review-img">
+                        <h4 class="review-title">User</h4>
+                    </div>
+
+                    <div class="review-data">
+                        <div class="review-rating">
+                            <i class="bi bi-star-fill"></i>
+                             <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-fill"></i>
+                               <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="reviews-description">
+                              “The titanium finish is stunning. I’ve worn it daily for workouts, meetings, and even formal events—it adapts to every look. 
+                              Battery life is insane, and the ECG feature helped me catch an irregular heartbeat early. Worth every rupee.”
+                        </p>
+
+                        <span class="review-date">Jun 04, 2022</span>
+                    </div>
+                </div>
+                     <div class="reviews-single">
+                    <div>
+                        <img src="user1.jpg" alt="" class="review-img">
+                        <h4 class="review-title">User</h4>
+                    </div>
+
+                    <div class="review-data">
+                        <div class="review-rating">
+                            <i class="bi bi-star-fill"></i>
+                             <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-fill"></i>
+                               <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="reviews-description">
+                            “Design and build are flawless. The only reason I’m giving 4 stars is the strap sizing—I had to swap for a smaller one. 
+                            But the UI is intuitive, and the health tracking is top-tier.”
+                        </p>
+
+                        <span class="review-date">Jul 20, 2024</span>
+                    </div>
+                </div>
+                     <div class="reviews-single">
+                    <div>
+                        <img src="user1.jpg" alt="" class="review-img">
+                        <h4 class="review-title">User</h4>
+                    </div>
+
+                    <div class="review-data">
+                        <div class="review-rating">
+                            <i class="bi bi-star-fill"></i>
+                             <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-fill"></i>
+                               <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="reviews-description">
+                             “I’ve owned smartwatches from Moto, but this one feels like a timepiece from a Bond movie. 
+                             The haptic feedback is buttery smooth, and the AMOLED display is pure eye candy. Even the packaging felt premium.”
+                        </p>
+
+                        <span class="review-date">May 16, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+    
+  <section id="product" class="section-p1">
+    <h2>New Arrivals</h2>
+    <p>Discover The New Modern Design</p>
+    <div class="pro-container">
+        <div class="pro">
+            <img src="watch.jpg" alt="">
+            <div class="des">
+                <span>Waynes</span>
+                <h5>Blaze series 10</h5>
+                <div class="star">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <h4>₹ 5,000</h4>
+            </div>
+            <a href="#"><i class="bi bi-cart Cart"></i></a>
+        </div>
+        <div class="pro">
+            <img src="watch2.jpg" alt="">
+            <div class="des">
+                <span>Waynes</span>
+                <h5>Brillia</h5>
+                <div class="star">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <h4>₹ 1,599</h4>
+            </div>
+            <a href="#"><i class="bi bi-cart Cart"></i></a>
+        </div>
+        <div class="pro">
+            <img src="watch3.jpg" alt="">
+            <div class="des">
+                <span>Waynes</span>
+                <h5>Rise</h5>
+                <div class="star">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <h4>₹ 1,099</h4>
+            </div>
+            <a href="#"><i class="bi bi-cart Cart"></i></a>
+        </div>
+        <div class="pro">
+            <img src="watch4.jpg" alt="">
+            <div class="des">
+                <span>Waynes</span>
+                <h5>Phoenix</h5>
+                <div class="star">
+                   <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <h4>₹ 1,199</h4>
+            </div>
+            <a href="#"><i class="bi bi-cart Cart"></i></a>
+        </div>
+        <div class="text-center">
+            <a href="shop.html" class="cta-btn primary">View All Products</a>
+        </div>
+    </div>
+  </section>
+
+ 
+
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to receive updates about new collections and exclusive offers</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+      
+      <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Waynes</h3>
+                    <p>Crafting exceptional timepieces for discerning individuals who appreciate the finest in horology.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>+1 (555) 123-4567</li>
+                        <li>info@Wayneswatches.com</li>
+                        <li>123 Watch Street, Chennai</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Waynes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+  
+</body>
+<script>
+    var MainImg = document.getElementById("MainImg");
+    var smallimg = document.getElementsByClassName("small-img");
+    
+    smallimg[0].onclick = function(){
+        MainImg.src = smallimg[2].src;
+    }
+      smallimg[2].onclick = function(){
+        MainImg.src = smallimg[2].src;
+    }
+      smallimg[3].onclick = function(){
+        MainImg.src = smallimg[3].src;
+    }
+      smallimg[4].onclick = function(){
+        MainImg.src = smallimg[4].src;
+    }
+
+</script>
+
+<script src="main.js"></script>
+<script src="script.js"></script>
+<script src="cart-manager.js"></script>
+</html>
